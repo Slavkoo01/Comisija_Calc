@@ -1,0 +1,40 @@
+.timeline {
+    display: flex;
+    height: 50px; /* Adjusted to fit the labels */
+    align-items: flex-end; /* Align items at the bottom */
+    position: relative; /* Make this relative for positioning the line */
+}
+
+.day {
+    width: 2px;
+    height: 35px;
+    background-color: black;
+    margin: 0 7.5px;
+}
+.day5 {
+    height: 50px;
+}
+
+.absent {
+    background-color: red;
+}
+
+.line {
+    background-color: #000;
+    height: 5px;
+    position: absolute; /* Position the line absolutely */
+    bottom: 0; /* Align to the bottom of the timeline */
+    transition: left 0.2s, width 0.2s; /* Smooth transition for the line */
+}
+
+.date-labels {
+    display: flex;
+    justify-content: space-between;
+    width: 675px;
+    margin-top: 10px; /* Space between the line and the labels */
+}
+
+.date-label {
+
+    font-size: 12px; /* Adjust font size */
+}
